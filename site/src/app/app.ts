@@ -21,7 +21,7 @@ export class App {
   
   protected readonly contact = {
     email: 'gautamivikhe09@gmail.com',
-    github: 'https://github.com/your-username',
+    github: 'https://github.com/Gautami-Vikhe',
     linkedin: 'https://www.linkedin.com/in/your-profile'
   };
 
@@ -36,12 +36,14 @@ export class App {
     {
       name: 'Student Management System',
       summary: 'Full-stack app with a .NET API, an Angular front end and a SQL Server database.',
-      tech: ['Angular', '.NET', 'SQL Server']
+      tech: ['Angular', '.NET', 'SQL Server'],
+      link: 'https://github.com/Gautami-Vikhe/StudentManagement'
     },
     {
       name: 'Task Manager',
       summary: 'Task management app built to practise Angular, .NET and SQL, one topic at a time.',
-      tech: ['Angular', '.NET', 'SQL']
+      tech: ['Angular', '.NET', 'SQL'],
+      link: 'https://github.com/Gautami-Vikhe/task-manager'
     }
   ];
 }
